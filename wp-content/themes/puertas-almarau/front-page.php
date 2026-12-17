@@ -57,19 +57,24 @@ $img = get_template_directory_uri() . '/assets/img/';
 <label>Nombre*<input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
 <label>Teléfono*<input type="tel" name="telefono" required autocomplete="tel" placeholder="600 000 000"></label>
 <label>Email<input type="email" name="email" autocomplete="email" placeholder="tu@email.com"></label>
-<label>Tipo de puerta*<select name="tipo_puerta" required>
-<option value="">Elige una opción</option>
-<option>Puerta interior</option>
-<option>Puerta blindada</option>
-<option>Puerta acorazada</option>
-<option>No lo sé, necesito asesoramiento</option>
-</select></label>
+<fieldset class="full tipos"><legend>¿Qué puertas necesitas?* <span>(puedes marcar varias)</span></legend>
+<label class="check"><input type="checkbox" name="tipo_puerta[]" value="Puertas interiores" id="chk-interiores"> Puertas interiores</label>
+<label class="cantidad" id="cantidad-interiores" hidden>¿Cuántas puertas interiores?<input type="number" name="cantidad_interiores" min="1" max="50" placeholder="Ej.: 5"></label>
+<label class="check"><input type="checkbox" name="tipo_puerta[]" value="Puerta blindada"> Puerta blindada</label>
+<label class="check"><input type="checkbox" name="tipo_puerta[]" value="Puerta acorazada"> Puerta acorazada</label>
+<label class="check"><input type="checkbox" name="tipo_puerta[]" value="No lo sé, necesito asesoramiento"> No lo sé, necesito asesoramiento</label>
+</fieldset>
 <label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
 <label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
 <button class="btn full" type="submit">Pedir presupuesto</button>
 </form>
 
 </div></div></section>
+
+<script>
+var chk=document.getElementById('chk-interiores'),cant=document.getElementById('cantidad-interiores');
+chk.addEventListener('change',function(){cant.hidden=!chk.checked;cant.querySelector('input').required=chk.checked;});
+</script>
 </main>
 <a class="wa-float" href="<?php echo esc_url($wa); ?>" aria-label="Escribir por WhatsApp">WhatsApp</a>
 <?php get_footer(); ?>
