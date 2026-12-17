@@ -1,2 +1,21 @@
-<footer class="site"><div class="wrap">© <?php echo date('Y'); ?> Puertas Almarau · Instalación de puertas interiores, blindadas y acorazadas</div></footer>
+<footer class="site"><div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="<?php echo esc_url(home_url('/')); ?>">PUERTAS <span>ALMARAU</span></a>
+<p class="footer-desc">Instalación de puertas interiores, blindadas y acorazadas. Medición, presupuesto claro e instalación cuidada.</p></div>
+<div><h3>Puertas</h3><ul>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas interiores</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas blindadas</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas acorazadas</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#casos">Casos de éxito</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#clientes">Clientes satisfechos</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#contacto">Pedir presupuesto</a></li>
+</ul></div>
+<div><h3>Legal</h3><ul>
+<li><a href="<?php echo esc_url(home_url('/aviso-legal/')); ?>">Aviso legal</a></li>
+<li><a href="<?php echo esc_url(home_url('/politica-de-privacidad/')); ?>">Política de privacidad</a></li>
+<li><a href="<?php echo esc_url(home_url('/politica-de-cookies/')); ?>">Política de cookies</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><span>© <?php echo date('Y'); ?> Puertas Almarau. Todos los derechos reservados.</span><span>Puertas interiores · Blindadas · Acorazadas</span></div>
+</div></footer>
 <?php wp_footer(); ?></body></html>
