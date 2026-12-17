@@ -65,6 +65,8 @@ $img = get_template_directory_uri() . '/assets/img/';
 <option>No lo sé, necesito asesoramiento</option>
 </select></label>
 <label id="cantidad-interiores" hidden>¿Cuántas puertas interiores?<input type="number" name="cantidad_interiores" min="1" max="50" placeholder="Ej.: 5"></label>
+<label>Municipio*<input type="text" name="municipio" required autocomplete="address-level2" placeholder="Ej.: Barcelona"></label>
+<label>Dirección<input type="text" name="direccion" autocomplete="street-address" placeholder="Calle y número"></label>
 <label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
 <label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
 <button class="btn full" type="submit">Pedir presupuesto</button>
