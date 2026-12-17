@@ -1,0 +1,57 @@
+<?php
+get_header();
+$wa_num = preg_replace('/\D+/', '', get_theme_mod('almarau_whatsapp', '34600000000'));
+$wa = 'https://wa.me/' . $wa_num . '?text=' . urlencode('Hola, quiero presupuesto para una puerta.');
+$zona = get_theme_mod('almarau_zona', '');
+$img = get_template_directory_uri() . '/assets/img/';
+?>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Puertas interiores · Blindadas · Acorazadas<?php if ($zona) echo ' · ' . esc_html($zona); ?></p>
+<h1>Tu casa, segura y bonita<br>desde la puerta.</h1>
+<p>Instalamos <strong>puertas interiores, blindadas y acorazadas</strong> con medición, presupuesto claro y un acabado cuidado. Tú eliges el diseño; nosotros nos encargamos de todo.</p>
+<div class="cta"><a class="btn" href="<?php echo esc_url($wa); ?>">Pedir presupuesto por WhatsApp</a><a class="btn ghost" href="#puertas">Ver tipos de puerta</a></div>
+<img src="<?php echo esc_url($img . 'hero.jpg'); ?>" alt="Puerta de entrada de roble instalada en una vivienda moderna">
+</div></section>
+
+<section id="puertas"><div class="wrap">
+<h2>Qué instalamos</h2><p class="sub">Tres especialidades, un mismo compromiso: que la puerta quede perfecta a la primera.</p>
+<div class="grid">
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'interior.jpg'); ?>" alt="Puerta interior blanca lacada en un pasillo luminoso"><div class="body"><span class="tag">Interior</span><h3>Puertas interiores</h3><p>Renueva tu casa sin meterte en una reforma. Lacadas, de madera o en espiga, con herrajes silenciosos y el acabado que combina con tu suelo.</p></div></article>
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'blindada.jpg'); ?>" alt="Puerta blindada con acabado en madera vista desde el recibidor"><div class="body"><span class="tag">Seguridad</span><h3>Puertas blindadas</h3><p>Refuerza tu entrada con hoja de acero, cerradura de seguridad y cilindro antibumping. Tranquilidad real sin renunciar al diseño.</p></div></article>
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'acorazada.jpg'); ?>" alt="Puerta acorazada gris antracita en la entrada de una casa"><div class="body"><span class="tag">Máxima protección</span><h3>Puertas acorazadas</h3><p>La opción más segura para tu vivienda: estructura integral de acero, bisagras protegidas y cerradura multipunto.</p></div></article>
+</div></div></section>
+
+<!-- Casos y testimonios de ejemplo para la maqueta: sustituir por trabajos y reseñas reales antes de publicar. -->
+<section id="casos"><div class="wrap">
+<h2>Casos de éxito</h2><p class="sub">Así puede quedar tu casa cuando la puerta se instala bien.</p>
+<div class="grid">
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'caso-interior.jpg'); ?>" alt="Pasillo renovado con puertas interiores blancas"><div class="body"><h3>Puertas interiores en un piso</h3><p>Un cambio sencillo que transforma el pasillo entero: puertas nuevas, herrajes discretos y acabado a juego con el suelo.</p></div></article>
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'caso-acorazada.jpg'); ?>" alt="Entrada de vivienda con puerta acorazada de roble"><div class="body"><h3>Acorazada en vivienda unifamiliar</h3><p>De una puerta débil a una entrada sólida y bonita, sin perder luz ni estilo en el recibidor.</p></div></article>
+<article class="card"><img loading="lazy" src="<?php echo esc_url($img . 'caso-blindada.jpg'); ?>" alt="Puerta blindada chapada en madera en un recibidor"><div class="body"><h3>Blindada con acabado en madera</h3><p>Seguridad por dentro, calidez por fuera: blindada chapada en roble a juego con el parquet.</p></div></article>
+</div><p class="note">Imágenes de ejemplo para la maqueta; se sustituirán por fotos de trabajos reales.</p></div></section>
+
+<section id="clientes"><div class="wrap">
+<h2>Clientes satisfechos</h2><p class="sub">Lo que buscamos en cada instalación: puntualidad, limpieza y un acabado que se note.</p>
+<div class="grid">
+<div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Vinieron a medir, me pasaron el presupuesto claro y la puerta quedó perfecta. Limpios y puntuales.»</p><footer><b>Cliente de puerta acorazada</b></footer></div>
+<div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Cambiamos todas las puertas interiores y parece otra casa. El acabado es de otro nivel, ni una rendija.»</p><footer><b>Cliente de puertas interiores</b></footer></div>
+<div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Me explicaron la diferencia entre blindada y acorazada sin venderme humo. Elegí la que necesitaba.»</p><footer><b>Cliente de puerta blindada</b></footer></div>
+</div><p class="note">Testimonios de ejemplo para la maqueta; se sustituirán por reseñas reales.</p></div></section>
+
+<section><div class="wrap">
+<h2>Así de fácil</h2><p class="sub">De la primera llamada a tu puerta nueva, en cuatro pasos.</p>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>Medición</h3><p>Vamos a tu casa, medimos y te asesoramos según lo que necesites.</p></div>
+<div class="step"><div class="num">02</div><h3>Presupuesto claro</h3><p>Precio cerrado por escrito, sin sorpresas ni letra pequeña.</p></div>
+<div class="step"><div class="num">03</div><h3>Instalación cuidada</h3><p>Retiramos la puerta antigua y dejamos la zona limpia.</p></div>
+<div class="step"><div class="num">04</div><h3>Revisión final</h3><p>Comprobamos contigo cierre, ajuste y acabado antes de irnos.</p></div>
+</div></div></section>
+
+<section id="contacto"><div class="wrap"><div class="final">
+<h2>¿Hablamos de tu puerta?</h2><p>Cuéntanos qué necesitas y te pasamos presupuesto sin compromiso. Respuesta rápida por WhatsApp.</p>
+<a class="btn" href="<?php echo esc_url($wa); ?>">Escribir por WhatsApp</a>
+</div></div></section>
+</main>
+<a class="wa-float" href="<?php echo esc_url($wa); ?>" aria-label="Escribir por WhatsApp">WhatsApp</a>
+<?php get_footer(); ?>
