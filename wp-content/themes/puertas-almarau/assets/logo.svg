@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72">
+<rect x="8" y="8" width="40" height="56" rx="3" fill="none" stroke="#1c1917" stroke-width="5"/>
+<path d="M8 64 L34 56 L34 16 L8 8 Z" fill="#b45309"/>
+<circle cx="29" cy="37" r="3" fill="#faf9f7"/>
+<text x="64" y="36" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" letter-spacing="3" fill="#1c1917">PUERTAS</text>
+<text x="64" y="60" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" letter-spacing="6" fill="#b45309">ALMARAU</text>
+</svg>
