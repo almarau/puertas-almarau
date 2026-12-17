@@ -20,3 +20,20 @@ add_action('wp_head', function () {
     echo '<meta property="og:description" content="' . esc_attr($desc) . '">' . "\n";
     echo '<meta property="og:type" content="website">' . "\n";
 });
+
+add_action('admin_post_almarau_presupuesto', 'almarau_presupuesto');
+add_action('admin_post_nopriv_almarau_presupuesto', 'almarau_presupuesto');
+function almarau_presupuesto() {
+    if (!isset($_POST['_wpnonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['_wpnonce'])), 'almarau_presupuesto')) {
+        wp_die('Solicitud no válida.');
+    }
+    $nombre = sanitize_text_field(wp_unslash($_POST['nombre'] ?? ''));
+    $telefono = sanitize_text_field(wp_unslash($_POST['telefono'] ?? ''));
+    $email = sanitize_email(wp_unslash($_POST['email'] ?? ''));
+    $tipo = sanitize_text_field(wp_unslash($_POST['tipo_puerta'] ?? ''));
+    $mensaje = sanitize_textarea_field(wp_unslash($_POST['mensaje'] ?? ''));
+    $cuerpo = "Nueva solicitud de presupuesto desde la web\n\nNombre: $nombre\nTeléfono: $telefono\nEmail: $email\nTipo de puerta: $tipo\n\nMensaje:\n$mensaje";
+    wp_mail(get_option('admin_email'), 'Presupuesto web: ' . $tipo . ' - ' . $nombre, $cuerpo, $email ? ['Reply-To: ' . $email] : []);
+    wp_safe_redirect(home_url('/?presupuesto=ok#contacto'));
+    exit;
+}
