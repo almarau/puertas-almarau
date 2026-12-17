@@ -1,0 +1,4 @@
+<?php /* Template Name: Política de privacidad */ get_header(); ?>
+<main><section><div class="wrap" style="max-width:760px"><h1 style="font-size:2.4rem">Política de privacidad</h1><p>Los datos que nos facilitas a través del formulario de contacto (nombre, teléfono, email, tipo de puerta, municipio y dirección) se utilizan únicamente para preparar tu presupuesto y contactar contigo.</p><p>No cedemos tus datos a terceros salvo obligación legal. Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición escribiéndonos por los canales de contacto de esta web.</p><p>Conservaremos tus datos mientras exista una relación comercial o durante los plazos exigidos por la normativa aplicable.</p>
+<p><a href="<?php echo esc_url(home_url('/')); ?>" style="text-decoration:underline">← Volver al inicio</a></p></div></section></main>
+<?php get_footer(); ?>
