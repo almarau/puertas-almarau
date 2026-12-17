@@ -50,8 +50,25 @@ $img = get_template_directory_uri() . '/assets/img/';
 </div></div></section>
 
 <section id="contacto"><div class="wrap"><div class="final">
-<h2>¿Hablamos de tu puerta?</h2><p>Cuéntanos qué necesitas y te pasamos presupuesto sin compromiso. Respuesta rápida por WhatsApp.</p>
-<a class="btn" href="<?php echo esc_url($wa); ?>">Escribir por WhatsApp</a>
+<h2>Pide tu presupuesto</h2><p>Cuéntanos qué puerta necesitas y te pasamos presupuesto sin compromiso. Si lo prefieres, escríbenos directamente por <a href="<?php echo esc_url($wa); ?>" style="text-decoration:underline">WhatsApp</a>.</p>
+<?php if (isset($_GET['presupuesto']) && $_GET['presupuesto'] === 'ok') : ?><div class="form-ok">Gracias, hemos recibido tu solicitud. Te contactaremos muy pronto.</div><?php endif; ?>
+<form class="form" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
+<input type="hidden" name="action" value="almarau_presupuesto"><?php wp_nonce_field('almarau_presupuesto'); ?>
+<label>Nombre*<input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
+<label>Teléfono*<input type="tel" name="telefono" required autocomplete="tel" placeholder="600 000 000"></label>
+<label>Email<input type="email" name="email" autocomplete="email" placeholder="tu@email.com"></label>
+<label>Tipo de puerta*<select name="tipo_puerta" required>
+<option value="">Elige una opción</option>
+<option>Puerta interior</option>
+<option>Puerta blindada</option>
+<option>Puerta acorazada</option>
+<option>No lo sé, necesito asesoramiento</option>
+</select></label>
+<label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
+<label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
+<button class="btn full" type="submit">Pedir presupuesto</button>
+</form>
+
 </div></div></section>
 </main>
 <a class="wa-float" href="<?php echo esc_url($wa); ?>" aria-label="Escribir por WhatsApp">WhatsApp</a>
