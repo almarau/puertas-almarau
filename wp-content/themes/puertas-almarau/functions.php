@@ -33,8 +33,10 @@ function almarau_presupuesto() {
     $tipo = sanitize_text_field(wp_unslash($_POST['tipo_puerta'] ?? ''));
     $cantidad = absint($_POST['cantidad_interiores'] ?? 0);
     if ($tipo === 'Puertas interiores' && $cantidad) { $tipo .= ' (' . $cantidad . ')'; }
+    $municipio = sanitize_text_field(wp_unslash($_POST['municipio'] ?? ''));
+    $direccion = sanitize_text_field(wp_unslash($_POST['direccion'] ?? ''));
     $mensaje = sanitize_textarea_field(wp_unslash($_POST['mensaje'] ?? ''));
-    $cuerpo = "Nueva solicitud de presupuesto desde la web\n\nNombre: $nombre\nTeléfono: $telefono\nEmail: $email\nTipo de puerta: $tipo\n\nMensaje:\n$mensaje";
+    $cuerpo = "Nueva solicitud de presupuesto desde la web\n\nNombre: $nombre\nTeléfono: $telefono\nEmail: $email\nTipo de puerta: $tipo\nMunicipio: $municipio\nDirección: $direccion\n\nMensaje:\n$mensaje";
     wp_mail(get_option('admin_email'), 'Presupuesto web: ' . $tipo . ' - ' . $nombre, $cuerpo, $email ? ['Reply-To: ' . $email] : []);
     wp_safe_redirect(home_url('/?presupuesto=ok#contacto'));
     exit;
