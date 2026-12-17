@@ -110,13 +110,14 @@ html{scroll-behavior:smooth}
 <label>Nombre*<input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
 <label>Teléfono*<input type="tel" name="telefono" required autocomplete="tel" placeholder="600 000 000"></label>
 <label>Email<input type="email" name="email" autocomplete="email" placeholder="tu@email.com"></label>
-<fieldset class="full tipos"><legend>¿Qué puertas necesitas?* <span>(puedes marcar varias)</span></legend>
-<label class="check"><input type="checkbox" name="tipo_puerta" value="Puertas interiores" id="chk-interiores"> Puertas interiores</label>
-<label class="cantidad" id="cantidad-interiores" hidden>¿Cuántas puertas interiores?<input type="number" name="cantidad_interiores" min="1" max="50" placeholder="Ej.: 5"></label>
-<label class="check"><input type="checkbox" name="tipo_puerta" value="Puerta blindada"> Puerta blindada</label>
-<label class="check"><input type="checkbox" name="tipo_puerta" value="Puerta acorazada"> Puerta acorazada</label>
-<label class="check"><input type="checkbox" name="tipo_puerta" value="No lo sé, necesito asesoramiento"> No lo sé, necesito asesoramiento</label>
-</fieldset>
+<label>Tipo de puerta*<select name="tipo_puerta" id="tipo-puerta" required>
+<option value="">Elige una opción</option>
+<option>Puertas interiores</option>
+<option>Puerta blindada</option>
+<option>Puerta acorazada</option>
+<option>No lo sé, necesito asesoramiento</option>
+</select></label>
+<label id="cantidad-interiores" hidden>¿Cuántas puertas interiores?<input type="number" name="cantidad_interiores" min="1" max="50" placeholder="Ej.: 5"></label>
 <label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
 <label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
 <button class="btn full" type="submit">Pedir presupuesto</button>
@@ -125,7 +126,7 @@ html{scroll-behavior:smooth}
 </div></div></section>
 <script>
 document.querySelector('.form').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
-var t='Hola, quiero presupuesto.%0A%0ANombre: '+encodeURIComponent(d.get('nombre'))+'%0ATeléfono: '+encodeURIComponent(d.get('telefono'))+(d.get('email')?'%0AEmail: '+encodeURIComponent(d.get('email')):'')+'%0ATipo de puerta: '+encodeURIComponent(d.getAll('tipo_puerta').map(function(t){return t==='Puertas interiores'&&d.get('cantidad_interiores')?t+' ('+d.get('cantidad_interiores')+')':t}).join(', '))+(d.get('mensaje')?'%0A%0A'+encodeURIComponent(d.get('mensaje')):'');
+var t='Hola, quiero presupuesto.%0A%0ANombre: '+encodeURIComponent(d.get('nombre'))+'%0ATeléfono: '+encodeURIComponent(d.get('telefono'))+(d.get('email')?'%0AEmail: '+encodeURIComponent(d.get('email')):'')+'%0ATipo de puerta: '+encodeURIComponent((d.get('tipo_puerta')==='Puertas interiores'&&d.get('cantidad_interiores')?d.get('tipo_puerta')+' ('+d.get('cantidad_interiores')+')':d.get('tipo_puerta')))+(d.get('mensaje')?'%0A%0A'+encodeURIComponent(d.get('mensaje')):'');
 window.open('https://wa.me/34600000000?text='+t,'_blank');});
 </script>
 </main>
@@ -134,7 +135,7 @@ window.open('https://wa.me/34600000000?text='+t,'_blank');});
 <footer class="site"><div class="wrap">© Puertas Almarau · Instalación de puertas interiores, blindadas y acorazadas</div></footer>
 
 <script>
-var chk=document.getElementById('chk-interiores'),cant=document.getElementById('cantidad-interiores');
-chk.addEventListener('change',function(){cant.hidden=!chk.checked;cant.querySelector('input').required=chk.checked;});
+var sel=document.getElementById('tipo-puerta'),cant=document.getElementById('cantidad-interiores');
+sel.addEventListener('change',function(){var es=sel.value==='Puertas interiores';cant.hidden=!es;cant.querySelector('input').required=es;});
 </script>
 </body></html>
