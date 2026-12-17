@@ -52,6 +52,7 @@ $img = get_template_directory_uri() . '/assets/img/';
 <section id="contacto"><div class="wrap"><div class="final">
 <h2>Pide tu presupuesto</h2><p>Cuéntanos qué puerta necesitas y te pasamos presupuesto sin compromiso. Si lo prefieres, escríbenos directamente por <a href="<?php echo esc_url($wa); ?>" style="text-decoration:underline">WhatsApp</a>.</p>
 <?php if (isset($_GET['presupuesto']) && $_GET['presupuesto'] === 'ok') : ?><div class="form-ok">Gracias, hemos recibido tu solicitud. Te contactaremos muy pronto.</div><?php endif; ?>
+<?php if (isset($_GET['presupuesto']) && $_GET['presupuesto'] === 'error') : ?><div class="form-error">No hemos podido enviar tu solicitud. Revisa los campos obligatorios o escríbenos directamente por <a href="<?php echo esc_url($wa); ?>" style="text-decoration:underline">WhatsApp</a> y te atendemos enseguida.</div><?php endif; ?>
 <form class="form" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
 <input type="hidden" name="action" value="almarau_presupuesto"><?php wp_nonce_field('almarau_presupuesto'); ?>
 <label>Nombre*<input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
