@@ -119,6 +119,8 @@ html{scroll-behavior:smooth}
 <option>No lo sé, necesito asesoramiento</option>
 </select></label>
 <label id="cantidad-interiores" hidden>¿Cuántas puertas interiores?<input type="number" name="cantidad_interiores" min="1" max="50" placeholder="Ej.: 5"></label>
+<label>Municipio*<input type="text" name="municipio" required autocomplete="address-level2" placeholder="Ej.: Barcelona"></label>
+<label>Dirección<input type="text" name="direccion" autocomplete="street-address" placeholder="Calle y número"></label>
 <label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
 <label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
 <button class="btn full" type="submit">Pedir presupuesto</button>
@@ -127,7 +129,7 @@ html{scroll-behavior:smooth}
 </div></div></section>
 <script>
 document.querySelector('.form').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);
-var t='Hola, quiero presupuesto.%0A%0ANombre: '+encodeURIComponent(d.get('nombre'))+'%0ATeléfono: '+encodeURIComponent(d.get('telefono'))+(d.get('email')?'%0AEmail: '+encodeURIComponent(d.get('email')):'')+'%0ATipo de puerta: '+encodeURIComponent((d.get('tipo_puerta')==='Puertas interiores'&&d.get('cantidad_interiores')?d.get('tipo_puerta')+' ('+d.get('cantidad_interiores')+')':d.get('tipo_puerta')))+(d.get('mensaje')?'%0A%0A'+encodeURIComponent(d.get('mensaje')):'');
+var t='Hola, quiero presupuesto.%0A%0ANombre: '+encodeURIComponent(d.get('nombre'))+'%0ATeléfono: '+encodeURIComponent(d.get('telefono'))+(d.get('email')?'%0AEmail: '+encodeURIComponent(d.get('email')):'')+'%0ATipo de puerta: '+encodeURIComponent((d.get('tipo_puerta')==='Puertas interiores'&&d.get('cantidad_interiores')?d.get('tipo_puerta')+' ('+d.get('cantidad_interiores')+')':d.get('tipo_puerta')))+'%0AMunicipio: '+encodeURIComponent(d.get('municipio'))+(d.get('direccion')?'%0ADirección: '+encodeURIComponent(d.get('direccion')):'')+(d.get('mensaje')?'%0A%0A'+encodeURIComponent(d.get('mensaje')):'');
 window.open('https://wa.me/34600000000?text='+t,'_blank');});
 </script>
 </main>
