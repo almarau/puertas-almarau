@@ -8,7 +8,7 @@
 <li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas acorazadas</a></li>
 <li><a href="<?php echo esc_url(home_url('/')); ?>#casos">Casos de éxito</a></li>
 <li><a href="<?php echo esc_url(home_url('/')); ?>#clientes">Clientes satisfechos</a></li>
-<li><a href="<?php echo esc_url(home_url('/')); ?>#contacto">Pedir presupuesto</a></li>
+<li><a href="<?php echo esc_url(home_url('/')); ?>#contacto">Solicitar presupuesto</a></li>
 </ul></div>
 <div><h3>Legal</h3><ul>
 <li><a href="<?php echo esc_url(home_url('/aviso-legal/')); ?>">Aviso legal</a></li>
