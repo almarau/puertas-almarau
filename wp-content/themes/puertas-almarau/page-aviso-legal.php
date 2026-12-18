@@ -5,12 +5,12 @@
 <li><strong>Titular:</strong> LAMIFACIL INSTALACIONES, S.L.</li>
 <li><strong>NIF:</strong> B24911349</li>
 <li><strong>Domicilio:</strong> C/ Lepant 270, Bajos, 08013 Barcelona, España</li>
-<li><strong>Correo electrónico:</strong> info@lamifacil.com</li>
-<li><strong>Sitio web:</strong> Puertas Almarau</li>
+<li><strong>Correo electrónico:</strong> info@puertasalmarau.com</li>
+<li><strong>Sitio web:</strong> https://puertasalmarau.com</li>
 </ul>
 <p><strong>Datos registrales:</strong> inscrita en el Registro Mercantil de Barcelona, hoja B-645908, inscripción 1.ª, practicada el 26 de noviembre de 2025.</p>
 <h2>2. Objeto y ámbito de aplicación</h2>
-<p>Este aviso legal regula el acceso, la navegación y el uso del sitio web Puertas Almarau, así como las responsabilidades derivadas de la utilización de sus contenidos. A través de este sitio se ofrece información sobre los servicios de instalación de puertas interiores, blindadas y acorazadas y otros trabajos ofrecidos por LAMIFACIL INSTALACIONES, S.L.</p>
+<p>Este aviso legal regula el acceso, la navegación y el uso del sitio web puertasalmarau.com, así como las responsabilidades derivadas de la utilización de sus contenidos. A través de este sitio se ofrece información sobre los servicios de instalación de puertas interiores, blindadas y acorazadas y otros trabajos ofrecidos por LAMIFACIL INSTALACIONES, S.L.</p>
 <h2>3. Condiciones de uso</h2>
 <p>La persona usuaria se compromete a utilizar el sitio web de forma lícita, diligente y conforme a la buena fe, el orden público y este aviso legal. No deberá realizar actividades que puedan dañar, sobrecargar o impedir el funcionamiento normal del sitio, ni utilizar sus contenidos con fines ilícitos o lesivos de los derechos e intereses de terceros.</p>
 <h2>4. Propiedad intelectual e industrial</h2>
