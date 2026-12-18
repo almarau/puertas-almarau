@@ -9,8 +9,8 @@ $img = get_template_directory_uri() . '/assets/img/';
 <section class="hero"><div class="wrap">
 <p class="eyebrow">Puertas interiores · Blindadas · Acorazadas<?php if ($zona) echo ' · ' . esc_html($zona); ?></p>
 <h1>Tu casa, segura y bonita<br>desde la puerta.</h1>
-<p>Instalamos <strong>puertas interiores, blindadas y acorazadas</strong> con medición, presupuesto claro y un acabado cuidado. Tú eliges el diseño; nosotros nos encargamos de todo.</p>
-<div class="cta"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn ghost" href="#puertas">Ver tipos de puerta</a></div>
+<p>Instalamos <strong>puertas interiores, blindadas y acorazadas</strong>. Te damos un presupuesto claro y dejamos un acabado cuidado. Tú eliges el diseño, nosotros hacemos el resto.</p>
+<div class="cta"><a class="btn" href="#contacto">Solicitar presupuesto</a><a class="btn ghost" href="#puertas">Ver tipos de puerta</a></div>
 <img src="<?php echo esc_url($img . 'hero.jpg'); ?>" alt="Puerta de entrada de roble instalada en una vivienda moderna">
 </div></section>
 
@@ -73,7 +73,7 @@ $img = get_template_directory_uri() . '/assets/img/';
 <label>Dirección<input type="text" name="direccion" autocomplete="street-address" placeholder="Calle y número"></label>
 <label class="full">Cuéntanos qué necesitas<textarea name="mensaje" rows="4" placeholder="Ej.: quiero cambiar la puerta de entrada de mi piso, vivo en…"></textarea></label>
 <label class="check full"><input type="checkbox" name="privacidad" required> Acepto que me contactéis para preparar mi presupuesto.</label>
-<button class="btn full" type="submit">Pedir presupuesto</button>
+<button class="btn full" type="submit">Solicitar presupuesto</button>
 </form>
 
 </div></div></section>
