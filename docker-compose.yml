@@ -33,6 +33,7 @@ services:
           wp core install --allow-root --url="http://localhost:$${WP_PORT:-8080}" --title="Puertas Almarau" --admin_user="$${WP_ADMIN_USER:-admin}" --admin_password="$${WP_ADMIN_PASSWORD:-admin}" --admin_email="$${WP_ADMIN_EMAIL:-admin@example.com}" --skip-email
         fi
         wp theme activate puertas-almarau --allow-root
+        wp plugin install wp-reviews-plugin-for-google --activate --allow-root
         wp option update blogdescription "Puertas interiores, blindadas y acorazadas" --allow-root
         wp option update timezone_string "Europe/Madrid" --allow-root
         wp rewrite structure "/%postname%/" --allow-root
