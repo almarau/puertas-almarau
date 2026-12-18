@@ -81,3 +81,4 @@ footer.site .footer-grid>div:first-child{text-align:center}footer.site .footer-d
 footer.site .logo img{display:block}
 footer.site .logo>span{color:#faf9f7}footer.site .logo>span>span{color:#f59e0b}
 header .logo-text span{color:#b45309}
+.wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;box-sizing:border-box}.wa-float svg{width:32px;height:32px;display:block}
