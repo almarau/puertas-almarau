@@ -11,6 +11,8 @@ add_action('customize_register', function ($wp_customize) {
     $wp_customize->add_setting('almarau_whatsapp', ['default' => '34600000000', 'sanitize_callback' => 'sanitize_text_field']);
     $wp_customize->add_control('almarau_whatsapp', ['label' => 'WhatsApp (prefijo país + número, solo dígitos)', 'section' => 'almarau_contacto', 'type' => 'text']);
     $wp_customize->add_setting('almarau_zona', ['default' => '', 'sanitize_callback' => 'sanitize_text_field']);
+    $wp_customize->add_setting('almarau_trustindex', ['default' => '', 'sanitize_callback' => 'sanitize_text_field']);
+    $wp_customize->add_control('almarau_trustindex', ['label' => 'Shortcode de reseñas Trustindex (ej.: [trustindex no-registration=google])', 'section' => 'almarau_contacto', 'type' => 'text']);
     $wp_customize->add_control('almarau_zona', ['label' => 'Zona de trabajo (ej.: Barcelona y alrededores)', 'section' => 'almarau_contacto', 'type' => 'text']);
 });
 add_action('wp_head', function () {
