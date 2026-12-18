@@ -10,7 +10,7 @@ $img = get_template_directory_uri() . '/assets/img/';
 <p class="eyebrow">Puertas interiores · Blindadas · Acorazadas<?php if ($zona) echo ' · ' . esc_html($zona); ?></p>
 <h1>Tu casa, segura y bonita<br>desde la puerta.</h1>
 <p>Instalamos <strong>puertas interiores, blindadas y acorazadas</strong> con medición, presupuesto claro y un acabado cuidado. Tú eliges el diseño; nosotros nos encargamos de todo.</p>
-<div class="cta"><a class="btn" href="<?php echo esc_url($wa); ?>">Pedir presupuesto por WhatsApp</a><a class="btn ghost" href="#puertas">Ver tipos de puerta</a></div>
+<div class="cta"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn ghost" href="#puertas">Ver tipos de puerta</a></div>
 <img src="<?php echo esc_url($img . 'hero.jpg'); ?>" alt="Puerta de entrada de roble instalada en una vivienda moderna">
 </div></section>
 
