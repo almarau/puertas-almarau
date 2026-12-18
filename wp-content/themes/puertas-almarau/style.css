@@ -77,3 +77,4 @@ footer.site a{color:#d6d3d1}footer.site a:hover{color:#fff;text-decoration:under
 .logo-text{display:flex;flex-direction:column;line-height:1.15}
 .logo .logo-text{color:#1c1917}.logo-text span{color:#b45309}footer.site .logo .logo-text{color:#faf9f7}footer.site .logo-text span{color:#f59e0b}
 .wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.wa-float{background:#25d366}
