@@ -1,7 +1,7 @@
 <footer class="site"><div class="wrap">
 <div class="footer-grid">
 <div><a class="logo" href="<?php echo esc_url(home_url('/')); ?>"><img src="<?php echo esc_url(get_template_directory_uri()); ?>/assets/logo-footer-icon.svg" alt="" width="34" height="34"><span>PUERTAS<span>ALMARAU</span></span></a>
-<p class="footer-desc">Instalación de puertas interiores, blindadas y acorazadas. Medición, presupuesto claro e instalación cuidada.</p></div>
+<p class="footer-desc">Instalación de puertas interiores, blindadas y acorazadas. Presupuesto claro e instalación cuidada.</p></div>
 <div><h3>Puertas</h3><ul>
 <li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas interiores</a></li>
 <li><a href="<?php echo esc_url(home_url('/')); ?>#puertas">Puertas blindadas</a></li>
