@@ -12,7 +12,7 @@
 </ul></div>
 <div><h3>Legal</h3><ul>
 <li><a href="<?php echo esc_url(home_url('/aviso-legal/')); ?>">Aviso legal</a></li>
-<li><a href="<?php echo esc_url(home_url('/politica-de-privacidad/')); ?>">Política de privacidad</a></li>
+<li><a href="<?php echo esc_url(home_url('/politica-privacidad/')); ?>">Política de privacidad</a></li>
 <li><a href="<?php echo esc_url(home_url('/politica-de-cookies/')); ?>">Política de cookies</a></li>
 </ul></div>
 </div>
