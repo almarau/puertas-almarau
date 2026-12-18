@@ -33,11 +33,14 @@ $img = get_template_directory_uri() . '/assets/img/';
 
 <section id="clientes"><div class="wrap">
 <h2>Clientes satisfechos</h2><p class="sub">Lo que buscamos en cada instalación: puntualidad, limpieza y un acabado que se note.</p>
+<?php $trustindex = get_theme_mod('almarau_trustindex', ''); if ($trustindex) : ?>
+<?php echo do_shortcode($trustindex); ?>
+<?php else : ?>
 <div class="grid">
 <div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Vinieron a medir, me pasaron el presupuesto claro y la puerta quedó perfecta. Limpios y puntuales.»</p><footer><b>Cliente de puerta acorazada</b></footer></div>
 <div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Cambiamos todas las puertas interiores y parece otra casa. El acabado es de otro nivel, ni una rendija.»</p><footer><b>Cliente de puertas interiores</b></footer></div>
 <div class="quote"><div class="stars" aria-label="Cinco estrellas">★★★★★</div><p>«Me explicaron la diferencia entre blindada y acorazada sin venderme humo. Elegí la que necesitaba.»</p><footer><b>Cliente de puerta blindada</b></footer></div>
-</div><p class="note">Testimonios de ejemplo para la maqueta; se sustituirán por reseñas reales.</p></div></section>
+</div><p class="note">Testimonios de ejemplo para la maqueta; se sustituirán por reseñas reales.</p><?php endif; ?></div></section>
 
 <section><div class="wrap">
 <h2>Así de fácil</h2><p class="sub">De la primera llamada a tu puerta nueva, en cinco pasos.</p>
