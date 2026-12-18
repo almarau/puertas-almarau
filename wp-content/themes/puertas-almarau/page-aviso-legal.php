@@ -1,6 +1,6 @@
 <?php /* Template Name: Aviso legal */ get_header(); ?>
 <main><section><div class="wrap" style="max-width:760px"><h1 style="font-size:2.4rem">Aviso legal</h1><h2>1. Datos identificativos</h2>
-<p>En cumplimiento del deber de información establecido en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se facilitan los siguientes datos del titular de este sitio web:</p>
+<p>En cumplimiento del deber de información establecido en la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se facilitan los siguientes datos del titular de este sitio web. Puertas Almarau es una marca comercial de LAMIFACIL INSTALACIONES, S.L.:</p>
 <ul>
 <li><strong>Titular:</strong> LAMIFACIL INSTALACIONES, S.L.</li>
 <li><strong>NIF:</strong> B24911349</li>
