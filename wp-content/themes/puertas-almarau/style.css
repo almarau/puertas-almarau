@@ -75,10 +75,8 @@ footer.site a{color:#d6d3d1}footer.site a:hover{color:#fff;text-decoration:under
 .form-error{background:#7f1d1d;color:#fee2e2;border-radius:12px;padding:16px 20px;margin-top:28px;font-weight:600}
 .logo{display:inline-flex;align-items:center;gap:12px}
 .logo-text{display:flex;flex-direction:column;line-height:1.15}
-.logo .logo-text{color:#1c1917}.logo-text span{color:#b45309}footer.site .logo .logo-text{color:#faf9f7}footer.site .logo-text span{color:#f59e0b}
-.wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.logo .logo-text{color:#1c1917}.logo-text span{color:#b45309}footer.site .logo .logo-text{color:#faf9f7}footer.site .wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .wa-float{background:#25d366}
 footer.site .footer-grid>div:first-child{text-align:center}footer.site .footer-desc{margin-left:auto;margin-right:auto}
 footer.site .logo img{display:block}
 footer.site .logo>span{color:#faf9f7}footer.site .logo>span>span{color:#f59e0b}
-.logo-text span{color:#f59e0b}
