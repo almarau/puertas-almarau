@@ -99,3 +99,4 @@ header .logo-text span{color:#b45309}
 .gallery.wide img{aspect-ratio:4/3;object-position:center}
 .gallery.wide img.contain{object-fit:contain;background:#fff}
 @media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.finishes-legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:0 0 28px;color:#44403c}.finishes-legend span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem}.dot{width:16px;height:16px;border-radius:50%;border:1px solid #d6d3d1;display:inline-block;flex:none}.dot.inox{background:linear-gradient(135deg,#fafaf9,#a8a29e 55%,#e7e5e4)}.dot.negro{background:linear-gradient(135deg,#57534e,#1c1917 60%,#44403c)}.dot.blanco{background:#fff}.dot.dorado{background:linear-gradient(135deg,#fde68a,#b45309 60%,#f59e0b)}.finishes{display:flex;gap:6px;justify-content:center;margin-top:8px}.kit-title{font-size:1.4rem;margin:48px 0 8px;letter-spacing:-.01em}
