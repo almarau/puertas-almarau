@@ -25,7 +25,7 @@ Espera unos segundos y abre http://localhost:8080 — WordPress se instala solo 
 
 En el panel: **Apariencia > Personalizar > Puertas Almarau: contacto**
 
-- WhatsApp de empresa (prefijo país + número, solo dígitos). El que viene, `34600000000`, es provisional.
+- WhatsApp de empresa (prefijo país + número, solo dígitos). El que viene por defecto es el real de empresa, `34747028557` (747 028 557).
 - Zona de trabajo (ej.: Barcelona y alrededores).
 
 Textos e imágenes: `wp-content/themes/puertas-almarau/front-page.php` y `assets/img/`.

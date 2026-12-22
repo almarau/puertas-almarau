@@ -1,6 +1,6 @@
 <?php
 get_header();
-$wa_num = preg_replace('/\D+/', '', get_theme_mod('almarau_whatsapp', '34600000000'));
+$wa_num = preg_replace('/\D+/', '', get_theme_mod('almarau_whatsapp', '34747028557'));
 $wa = 'https://wa.me/' . $wa_num . '?text=' . urlencode('Hola, quiero presupuesto para una puerta.');
 $zona = get_theme_mod('almarau_zona', '');
 $img = get_template_directory_uri() . '/assets/img/';

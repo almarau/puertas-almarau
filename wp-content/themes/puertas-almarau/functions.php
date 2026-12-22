@@ -8,7 +8,7 @@ add_action('wp_enqueue_scripts', function () {
 });
 add_action('customize_register', function ($wp_customize) {
     $wp_customize->add_section('almarau_contacto', ['title' => 'Puertas Almarau: contacto', 'priority' => 30]);
-    $wp_customize->add_setting('almarau_whatsapp', ['default' => '34600000000', 'sanitize_callback' => 'sanitize_text_field']);
+    $wp_customize->add_setting('almarau_whatsapp', ['default' => '34747028557', 'sanitize_callback' => 'sanitize_text_field']);
     $wp_customize->add_control('almarau_whatsapp', ['label' => 'WhatsApp (prefijo país + número, solo dígitos)', 'section' => 'almarau_contacto', 'type' => 'text']);
     $wp_customize->add_setting('almarau_zona', ['default' => '', 'sanitize_callback' => 'sanitize_text_field']);
     $wp_customize->add_setting('almarau_trustindex', ['default' => '', 'sanitize_callback' => 'sanitize_text_field']);
