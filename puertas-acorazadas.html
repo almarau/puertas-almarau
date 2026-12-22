@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puertas acorazadas — Puertas Almarau</title><link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+<meta name="description" content="La opción más segura para tu vivienda: estructura de acero certificada Clase 3 antiefracción, con aislamiento acústico de 35 dB y acabados a juego con tu casa.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#1c1917;background:#faf9f7;line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(250,249,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e7e5e4;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:800;letter-spacing:.04em;font-size:1.15rem}.logo span{color:#b45309}
+.menu{display:flex;gap:28px;font-size:.95rem}.menu a:hover{color:#b45309}
+.btn{display:inline-block;background:#b45309;color:#fff;padding:14px 28px;border-radius:999px;font-weight:700}
+.btn:hover{background:#92400e}.btn.ghost{background:transparent;color:#1c1917;border:2px solid #1c1917}
+.hero{padding:88px 0 72px;text-align:center}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.12;margin:0 0 20px;letter-spacing:-.02em}
+.hero p{font-size:1.2rem;color:#57534e;max-width:680px;margin:0 auto 36px}
+.hero .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero img{margin:56px auto 0;border-radius:24px;aspect-ratio:21/9;object-fit:cover;width:100%}
+section{padding:80px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px;letter-spacing:-.02em}
+.sub{color:#57534e;max-width:640px;margin:0 0 44px;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.card{background:#fff;border:1px solid #e7e5e4;border-radius:20px;overflow:hidden}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}.card .body{padding:26px}
+.card h3{margin:0 0 10px;font-size:1.3rem}.card p{margin:0;color:#57534e}
+.tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:.8rem;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.quote{background:#fff;border:1px solid #e7e5e4;border-radius:20px;padding:30px}
+.quote p{font-size:1.05rem;margin:0 0 18px}.stars{color:#d97706;letter-spacing:2px;margin-bottom:14px}
+.quote footer{color:#57534e;font-size:.92rem}.quote footer b{color:#1c1917}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative;margin-top:12px}
+.steps::before{content:'';position:absolute;top:27px;left:10%;right:10%;height:2px;background:#e7e5e4}
+.step{text-align:center;position:relative;padding:0 4px}
+.step .num{width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:#b45309;color:#fff;font-size:1.15rem;font-weight:800;display:flex;align-items:center;justify-content:center;position:relative;z-index:1;box-shadow:0 0 0 8px #faf9f7}
+.step h3{margin:0 0 8px;font-size:1.05rem;line-height:1.3}.step p{color:#57534e;margin:0;font-size:.92rem}
+@media(max-width:820px){.steps{grid-template-columns:1fr;gap:0}.steps::before{top:0;bottom:0;left:27px;right:auto;width:2px;height:auto}.step{display:grid;grid-template-columns:56px 1fr;column-gap:20px;text-align:left;padding:14px 0}.step .num{margin:0;grid-row:span 2}}
+.final{background:#1c1917;color:#faf9f7;border-radius:28px;padding:64px 40px;text-align:center}
+.final p{color:#d6d3d1;max-width:560px;margin:0 auto 32px;font-size:1.1rem}
+footer.site{padding:36px 0;color:#78716c;font-size:.9rem;text-align:center}
+@media(max-width:640px){.menu{display:none}.hero{padding:56px 0 48px}section{padding:56px 0}}
+
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:800;color:#b45309;margin:0 0 18px}
+.note{color:#a8a29e;font-size:.85rem;margin-top:18px}
+.wa-float{position:fixed;right:18px;bottom:18px;background:#128c4b;color:#fff;font-weight:800;padding:13px 20px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.22);z-index:20}
+html{scroll-behavior:smooth}
+
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left;margin-top:36px}
+.form label{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:.95rem}
+.form input,.form select,.form textarea{padding:14px 16px;border-radius:12px;border:1px solid #44403c;background:#292524;color:#faf9f7;font:inherit;font-weight:400}
+.form input::placeholder,.form textarea::placeholder{color:#a8a29e}
+.form .full{grid-column:1/-1}
+.form .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;color:#d6d3d1}
+.form .check input{margin-top:4px}
+.form button{border:0;cursor:pointer;font:inherit}
+.form-ok{background:#14532d;color:#dcfce7;border-radius:12px;padding:16px 20px;margin-top:28px;font-weight:600}
+@media(max-width:640px){.form{grid-template-columns:1fr}}
+
+.form fieldset.tipos{grid-column:1/-1;border:1px solid #44403c;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:14px;margin:0}
+.form fieldset.tipos legend{font-weight:600;padding:0 8px}.form fieldset.tipos legend span{font-weight:400;color:#a8a29e;font-size:.9rem}
+.form .cantidad{max-width:260px;margin-left:30px}
+[hidden]{display:none!important}
+.btn-nav{padding:12px 22px;font-size:.95rem}
+
+footer.site{background:#1c1917;color:#d6d3d1;padding:64px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer.site .logo{color:#faf9f7}
+.footer-desc{color:#a8a29e;max-width:340px;margin:16px 0 0}
+footer.site h3{color:#faf9f7;font-size:.95rem;margin:0 0 18px;text-transform:uppercase;letter-spacing:.08em}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+footer.site a{color:#d6d3d1}footer.site a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid #292524;margin-top:48px;padding-top:24px;color:#a8a29e;font-size:.9rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr;gap:36px}}
+.form-error{background:#7f1d1d;color:#fee2e2;border-radius:12px;padding:16px 20px;margin-top:28px;font-weight:600}
+.logo{display:inline-flex;align-items:center;gap:12px}
+.logo-text{display:flex;flex-direction:column;line-height:1.15}
+.logo .logo-text{color:#1c1917}.logo-text span{color:#b45309}footer.site .logo .logo-text{color:#faf9f7}footer.site .wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.wa-float{background:#25d366}
+footer.site .footer-grid>div:first-child{text-align:center}footer.site .footer-desc{margin-left:auto;margin-right:auto}
+footer.site .logo>span{color:#faf9f7}footer.site .logo>span>span{color:#f59e0b}
+header .logo-text span{color:#b45309}
+.wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;box-sizing:border-box}.wa-float svg{width:32px;height:32px;display:block}
+@media(max-width:640px){.btn-nav{margin-right:6px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{background:#faf9f7;border:1px solid #e7e5e4;border-radius:999px;padding:6px 14px;font-size:.92rem;color:#44403c}
+.feats{margin:14px 0 0;padding-left:20px;color:#57534e}
+.feats li{margin:8px 0}
+.card a.more{display:inline-block;margin-top:16px;font-weight:700;color:#b45309}
+.page-hero img{margin:48px auto 0;border-radius:24px;aspect-ratio:21/9;object-fit:cover;width:100%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:20px}
+.gallery figure{margin:0;background:#fff;border:1px solid #e7e5e4;border-radius:16px;overflow:hidden}
+.gallery img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top}
+.gallery figcaption{padding:12px 14px;font-weight:600;font-size:.95rem;text-align:center}
+.gallery.wide{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.gallery.wide img{aspect-ratio:4/3;object-position:center}
+.gallery.wide img.contain{object-fit:contain;background:#fff}
+@media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html"><img src="logo-icon.svg" alt="" width="34" height="34"><span class="logo-text">PUERTAS<span>ALMARAU</span></span></a>
+<a class="btn btn-nav" href="index.html#contacto">PRESUPUESTO</a></div></header>
+<main>
+<section class="hero page-hero"><div class="wrap">
+<p class="eyebrow">Puertas acorazadas · Máxima protección</p>
+<h1>Puertas acorazadas</h1>
+<p>La opción más segura para tu vivienda: estructura de acero certificada Clase 3 antiefracción, con aislamiento acústico de 35 dB y acabados a juego con tu casa.</p>
+<div class="cta"><a class="btn" href="index.html#contacto">Solicitar presupuesto</a></div>
+<img src="wp-content/themes/puertas-almarau/assets/img/acorazada.jpg" alt="Puerta acorazada gris antracita en la entrada de una casa">
+</div></section>
+<section><div class="wrap"><h2>Seguridad certificada</h2><p class="sub">Certificado Clase 3 antiefracción: la puerta ha superado los ensayos de resistencia a los intentos de intrusión.</p><div class="grid"><article class="card"><div class="body"><span class="tag">Cierre</span><h3>10 puntos de cierre lateral</h3><p>Diez puntos de cierre repartidos por el lateral de la hoja, con cerradura de engranajes autoblocante de alta seguridad.</p></div></article><article class="card"><div class="body"><span class="tag">Protección</span><h3>Antitaladro y antitarjeta</h3><p>Protección antitaladro en la cerradura y sistema antitarjeta contra la apertura con plásticos.</p></div></article><article class="card"><div class="body"><span class="tag">Antipalanca</span><h3>4 bulones fijos antipalanca</h3><p>Cuatro bulones fijos por el lado de las bisagras, para que la hoja no se pueda apalancar.</p></div></article></div></div></section>
+<section><div class="wrap"><h2>Confort e instalación</h2><p class="sub">Seguridad por dentro, tranquilidad también en el día a día.</p><div class="grid"><article class="card"><div class="body"><span class="tag">Aislamiento</span><h3>Aislamiento acústico 35 dB</h3><p>Menos ruido del rellano y la calle, y mejor cierre térmico de la vivienda.</p></div></article><article class="card"><div class="body"><span class="tag">Mirilla</span><h3>Mirilla gran angular</h3><p>Visión amplia del rellano sin abrir la puerta.</p></div></article><article class="card"><div class="body"><span class="tag">Reforma</span><h3>Instalación en reforma sin obra</h3><p>Marco y premarco de acero electrocincado, con marco tubular sobre premarco de madera: se instala en reforma sin obra.</p></div></article></div></div></section>
+<section><div class="wrap"><h2>Así se ve una acorazada</h2><p class="sub">Estructura de acero Clase 3 con panel a juego con tu vivienda, instalada en reforma sin obra.</p><div class="gallery wide"><figure><img src="assets/modelos/acorazada-portal.jpg" alt="Puerta acorazada: Acorazada en portal" loading="lazy"><figcaption>Acorazada en portal</figcaption></figure><figure><img src="assets/modelos/acorazada-interior.jpg" alt="Puerta acorazada: Vista desde el interior" loading="lazy"><figcaption>Vista desde el interior</figcaption></figure><figure><img class="contain" src="assets/modelos/acorazada-detalle.jpg" alt="Puerta acorazada: Hoja y puntos de cierre" loading="lazy"><figcaption>Hoja y puntos de cierre</figcaption></figure></div></div></section>
+<section><div class="wrap"><div class="final">
+<h2>¿Ponemos una acorazada en tu casa?</h2><p>Cuéntanos cómo es tu puerta actual y te pasamos presupuesto claro, sin letra pequeña.</p>
+<a class="btn" href="index.html#contacto">Solicitar presupuesto</a>
+</div></div></section>
+</main>
+
+<a class="wa-float" href="https://wa.me/34600000000" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" width="34" height="34" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<footer class="site"><div class="wrap">
+<div class="footer-grid">
+<div><a class="logo" href="index.html"><img src="logo-footer-icon.svg" alt="" width="34" height="34"><span>PUERTAS<span>ALMARAU</span></span></a>
+<p class="footer-desc">Instalación de puertas interiores, blindadas y acorazadas. Presupuestos claros, sin letra pequeña e instalaciones cuidadas al detalle.</p></div>
+<div><h3>Puertas</h3><ul>
+<li><a href="index.html#puertas">Puertas interiores</a></li>
+<li><a href="index.html#puertas">Puertas blindadas</a></li>
+<li><a href="index.html#puertas">Puertas acorazadas</a></li>
+<li><a href="index.html#casos">Casos de éxito</a></li>
+<li><a href="index.html#clientes">Clientes satisfechos</a></li>
+<li><a href="index.html#contacto">Solicitar presupuesto</a></li>
+</ul></div>
+<div><h3>Legal</h3><ul>
+<li><a href="aviso-legal.html">Aviso legal</a></li>
+<li><a href="politica-de-privacidad.html">Política de privacidad</a></li>
+<li><a href="politica-de-cookies.html">Política de cookies</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Puertas Almarau. Todos los derechos reservados.</span><span>Puertas interiores · Blindadas · Acorazadas</span></div>
+</div></footer>
+</body></html>

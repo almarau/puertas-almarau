@@ -20,7 +20,7 @@ section{padding:80px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px;let
 .sub{color:#57534e;max-width:640px;margin:0 0 44px;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 .card{background:#fff;border:1px solid #e7e5e4;border-radius:20px;overflow:hidden}
-.card img{aspect-ratio:4/3;object-fit:cover;width:100%}.card .body{padding:26px}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}.card .body{padding:26px}.card a.card-photo{display:block;overflow:hidden}.card a.card-photo img{transition:transform .35s ease,opacity .35s ease}.card a.card-photo:hover img{transform:scale(1.03);opacity:.95}
 .card h3{margin:0 0 10px;font-size:1.3rem}.card p{margin:0;color:#57534e}
 .tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:.8rem;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .quote{background:#fff;border:1px solid #e7e5e4;border-radius:20px;padding:30px}
@@ -78,6 +78,13 @@ footer.site .logo>span{color:#faf9f7}footer.site .logo>span>span{color:#f59e0b}
 header .logo-text span{color:#b45309}
 .wa-float{width:60px;height:60px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;box-sizing:border-box}.wa-float svg{width:32px;height:32px;display:block}
 @media(max-width:640px){.btn-nav{margin-right:6px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{background:#faf9f7;border:1px solid #e7e5e4;border-radius:999px;padding:6px 14px;font-size:.92rem;color:#44403c}
+.feats{margin:14px 0 0;padding-left:20px;color:#57534e}
+.feats li{margin:8px 0}
+.card a.more{display:inline-block;margin-top:16px;font-weight:700;color:#b45309}
+.page-hero img{margin:48px auto 0;border-radius:24px;aspect-ratio:21/9;object-fit:cover;width:100%}
 </style></head><body>
 <header><div class="wrap nav"><a class="logo" href="#"><img src="logo-icon.svg" alt="" width="34" height="34"><span class="logo-text">PUERTAS<span>ALMARAU</span></span></a>
 <a class="btn btn-nav" href="#contacto">PRESUPUESTO</a></div></header>
@@ -93,9 +100,9 @@ header .logo-text span{color:#b45309}
 <section id="puertas"><div class="wrap">
 <h2>Qué instalamos</h2><p class="sub">Tres especialidades, un mismo compromiso: que la puerta quede perfecta a la primera.</p>
 <div class="grid">
-<article class="card"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/interior.jpg" alt="Puerta interior blanca lacada en un pasillo luminoso"><div class="body"><span class="tag">Interior</span><h3>Puertas interiores</h3><p>Renueva tu casa sin meterte en una reforma. Lacadas, de madera o en espiga, con herrajes silenciosos y el acabado que combina con tu suelo.</p></div></article>
-<article class="card"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/blindada.jpg" alt="Puerta blindada con acabado en madera vista desde el recibidor"><div class="body"><span class="tag">Seguridad</span><h3>Puertas blindadas</h3><p>Refuerza tu entrada con hoja de acero, cerradura de seguridad y cilindro antibumping. Tranquilidad real sin renunciar al diseño.</p></div></article>
-<article class="card"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/acorazada.jpg" alt="Puerta acorazada gris antracita en la entrada de una casa"><div class="body"><span class="tag">Máxima protección</span><h3>Puertas acorazadas</h3><p>La opción más segura para tu vivienda: estructura integral de acero, bisagras protegidas y cerradura multipunto.</p></div></article>
+<article class="card"><a class="card-photo" href="puertas-interiores.html" aria-label="Ver puertas interiores"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/interior.jpg" alt="Puerta interior blanca lacada en un pasillo luminoso"></a><div class="body"><span class="tag">Interior</span><h3><a href="puertas-interiores.html">Puertas interiores</a></h3><p>Renueva tu casa sin meterte en una reforma. Lacadas, de madera o en espiga, con herrajes silenciosos y el acabado que combina con tu suelo.<a class="more" href="puertas-interiores.html">Ver modelos →</a></p></div></article>
+<article class="card"><a class="card-photo" href="puertas-blindadas.html" aria-label="Ver puertas blindadas"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/blindada.jpg" alt="Puerta blindada con acabado en madera vista desde el recibidor"></a><div class="body"><span class="tag">Seguridad</span><h3><a href="puertas-blindadas.html">Puertas blindadas</a></h3><p>Refuerza tu entrada con hoja de acero, cerradura de seguridad y cilindro antibumping. Tranquilidad real sin renunciar al diseño.<a class="more" href="puertas-blindadas.html">Ver modelos →</a></p></div></article>
+<article class="card"><a class="card-photo" href="puertas-acorazadas.html" aria-label="Ver puertas acorazadas"><img loading="lazy" src="wp-content/themes/puertas-almarau/assets/img/acorazada.jpg" alt="Puerta acorazada gris antracita en la entrada de una casa"></a><div class="body"><span class="tag">Máxima protección</span><h3><a href="puertas-acorazadas.html">Puertas acorazadas</a></h3><p>La opción más segura para tu vivienda: estructura integral de acero, bisagras protegidas y cerradura multipunto.<a class="more" href="puertas-acorazadas.html">Ver modelos →</a></p></div></article>
 </div></div></section>
 
 <!-- Casos y testimonios de ejemplo para la maqueta: sustituir por trabajos y reseñas reales antes de publicar. -->
@@ -161,9 +168,9 @@ window.open('https://wa.me/34600000000?text='+t,'_blank');});
 <div><a class="logo" href="index.html"><img src="logo-footer-icon.svg" alt="" width="34" height="34"><span>PUERTAS<span>ALMARAU</span></span></a>
 <p class="footer-desc">Instalación de puertas interiores, blindadas y acorazadas. Presupuestos claros, sin letra pequeña e instalaciones cuidadas al detalle.</p></div>
 <div><h3>Puertas</h3><ul>
-<li><a href="index.html#puertas">Puertas interiores</a></li>
-<li><a href="index.html#puertas">Puertas blindadas</a></li>
-<li><a href="index.html#puertas">Puertas acorazadas</a></li>
+<li><a href="puertas-interiores.html">Puertas interiores</a></li>
+<li><a href="puertas-blindadas.html">Puertas blindadas</a></li>
+<li><a href="puertas-acorazadas.html">Puertas acorazadas</a></li>
 <li><a href="index.html#casos">Casos de éxito</a></li>
 <li><a href="index.html#clientes">Clientes satisfechos</a></li>
 <li><a href="index.html#contacto">Solicitar presupuesto</a></li>
