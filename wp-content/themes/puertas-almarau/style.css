@@ -95,5 +95,6 @@ header .logo-text span{color:#b45309}
 .gallery img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top}
 .gallery figcaption{padding:12px 14px;font-weight:600;font-size:.95rem;text-align:center}
 .gallery.wide{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.gallery.wide img{aspect-ratio:4/3}
+.gallery.wide img{aspect-ratio:4/3;object-position:center}
+.gallery.wide img.contain{object-fit:contain;background:#fff}
 @media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
