@@ -90,6 +90,7 @@ header .logo-text span{color:#b45309}
 .feats li{margin:8px 0}
 .card a.more{display:inline-block;margin-top:16px;font-weight:700;color:#b45309}
 .page-hero img{margin:48px auto 0;border-radius:24px;aspect-ratio:21/9;object-fit:cover;width:100%}
+.gallery[id]{scroll-margin-top:96px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:20px}
 .gallery figure{margin:0;background:#fff;border:1px solid #e7e5e4;border-radius:16px;overflow:hidden}
 .gallery img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top}
