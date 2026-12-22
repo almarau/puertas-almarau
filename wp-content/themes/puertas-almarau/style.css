@@ -21,9 +21,9 @@ header{position:sticky;top:0;background:rgba(250,249,247,.92);backdrop-filter:bl
 section{padding:80px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px;letter-spacing:-.02em}
 .sub{color:#57534e;max-width:640px;margin:0 0 44px;font-size:1.05rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.card{background:#fff;border:1px solid #e7e5e4;border-radius:20px;overflow:hidden}
-.card img{aspect-ratio:4/3;object-fit:cover;width:100%}.card .body{padding:26px}.card a.card-photo{display:block;overflow:hidden}.card a.card-photo img{transition:transform .35s ease,opacity .35s ease}.card a.card-photo:hover img{transform:scale(1.03);opacity:.95}
-.card h3{margin:0 0 10px;font-size:1.3rem}.card p{margin:0;color:#57534e}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #e7e5e4;border-radius:20px;overflow:hidden}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}.card .body{flex:1;display:flex;flex-direction:column;padding:26px}.card a.card-photo{display:block;overflow:hidden}.card a.card-photo img{transition:transform .35s ease,opacity .35s ease}.card a.card-photo:hover img{transform:scale(1.03);opacity:.95}
+.card h3{margin:0 0 10px;font-size:1.3rem}.card p{flex:1;display:flex;flex-direction:column;margin:0;color:#57534e}
 .tag{display:inline-block;background:#fef3c7;color:#92400e;font-size:.8rem;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
 .quote{background:#fff;border:1px solid #e7e5e4;border-radius:20px;padding:30px}
 .quote p{font-size:1.05rem;margin:0 0 18px}.stars{color:#d97706;letter-spacing:2px;margin-bottom:14px}
@@ -88,7 +88,7 @@ header .logo-text span{color:#b45309}
 .chips li{background:#faf9f7;border:1px solid #e7e5e4;border-radius:999px;padding:6px 14px;font-size:.92rem;color:#44403c}
 .feats{margin:14px 0 0;padding-left:20px;color:#57534e}
 .feats li{margin:8px 0}
-.card a.more{display:block;margin-top:16px;font-weight:700;color:#b45309}
+.card a.more{display:block;margin-top:auto;padding-top:16px;font-weight:700;color:#b45309}
 .page-hero img{margin:48px auto 0;border-radius:24px;aspect-ratio:21/9;object-fit:cover;width:100%}
 .gallery[id]{scroll-margin-top:96px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:20px}
