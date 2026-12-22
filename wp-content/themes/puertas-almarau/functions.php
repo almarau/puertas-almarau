@@ -3,6 +3,28 @@ add_action('after_setup_theme', function () {
     add_theme_support('title-tag');
     add_theme_support('post-thumbnails');
 });
+// Títulos de pestaña correctos aunque la página se creara con el slug como título.
+add_filter('document_title_parts', function ($parts) {
+    $titulos = [
+        'puertas-interiores' => 'Puertas interiores',
+        'puertas-blindadas' => 'Puertas blindadas',
+        'puertas-acorazadas' => 'Puertas acorazadas',
+        'aviso-legal' => 'Aviso legal',
+        'politica-privacidad' => 'Política de privacidad',
+        'politica-de-privacidad' => 'Política de privacidad',
+        'politica-de-cookies' => 'Política de cookies',
+    ];
+    if (is_front_page()) {
+        $parts = ['title' => 'Puertas interiores, blindadas y acorazadas', 'site' => 'Puertas Almarau'];
+    } elseif (is_page()) {
+        $slug = get_post_field('post_name', get_queried_object_id());
+        if (isset($titulos[$slug])) {
+            $parts['title'] = $titulos[$slug];
+            $parts['site'] = 'Puertas Almarau';
+        }
+    }
+    return $parts;
+});
 add_action('wp_enqueue_scripts', function () {
     wp_enqueue_style('puertas-almarau', get_stylesheet_uri(), [], '1.1.0');
 });
